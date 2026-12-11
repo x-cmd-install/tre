@@ -1,17 +1,5 @@
-- repo: aosc
-  srcname: app-utils/tre
-  binname: tre
-  visiblename: tre
-  version: 0.9.0
-  origversion: null
-  status: newest
-  summary: The approximate regex matching library and agrep command line tool
-  maintainers:
-    - fallback-mnt-aosc@repology
-  categories:
-    - utils
-- repo: debian_11
-  subrepo: bullseye/main
+- repo: apertis_v2023
+  subrepo: v2023/development
   srcname: tre
   binnames:
     - libtre5
@@ -19,13 +7,82 @@
     - tre-agrep
   visiblename: tre
   version: 0.8.0
-  origversion: 0.8.0-6
+  origversion: 0.8.0-6co1
   status: outdated
   maintainers:
     - sanvila@debian.org
     - pdm@debian.org
+- repo: chromebrew
+  srcname: tre
+  visiblename: tre
+  version: 0.9.0
+  origversion: null
+  status: newest
+  summary: The approximate regex matching library and agrep command line tool.
+  licenses:
+    - BSD-2
+- repo: conancenter
+  srcname: tre
+  visiblename: tre
+  version: cci.20230717
+  origversion: null
+  status: outdated
+- repo: cygwin
+  srcname: tre
+  binname: agrep
+  visiblename: agrep
+  version: 0.9.0
+  origversion: 0.9.0-1
+  status: newest
+  summary: Regexp matching library
+  maintainers:
+    - andrew.schulman@cygwin
+  licenses:
+    - BSD-2-Clause
   categories:
-    - libs
+    - Utils
+- repo: cygwin
+  srcname: tre
+  binname: libtre-devel
+  visiblename: libtre-devel
+  version: 0.9.0
+  origversion: 0.9.0-1
+  status: newest
+  summary: Regexp matching library
+  maintainers:
+    - andrew.schulman@cygwin
+  licenses:
+    - BSD-2-Clause
+  categories:
+    - Devel
+- repo: cygwin
+  srcname: tre
+  binname: libtre5
+  visiblename: libtre5
+  version: 0.9.0
+  origversion: 0.9.0-1
+  status: newest
+  summary: Regexp matching library
+  maintainers:
+    - andrew.schulman@cygwin
+  licenses:
+    - BSD-2-Clause
+  categories:
+    - Libs
+- repo: cygwin
+  srcname: tre
+  binname: tre-debuginfo
+  visiblename: tre-debuginfo
+  version: 0.9.0
+  origversion: 0.9.0-1
+  status: newest
+  summary: Regexp matching library
+  maintainers:
+    - andrew.schulman@cygwin
+  licenses:
+    - BSD-2-Clause
+  categories:
+    - Debug
 - repo: aix_osp
   srcname: tre
   visiblename: tre
@@ -50,6 +107,87 @@
   version: 0.8.0
   origversion: 0.8.0-2
   status: outdated
+- repo: alpine_3_25
+  subrepo: community
+  srcname: tre
+  binname: agrep
+  visiblename: agrep
+  version: 0.9.0
+  origversion: 0.9.0-r0
+  status: newest
+  summary: approximate grepping
+  maintainers:
+    - alhassanaraouf@disroot.org
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_25
+  subrepo: community
+  srcname: tre
+  binname: agrep-doc
+  visiblename: agrep-doc
+  version: 0.9.0
+  origversion: 0.9.0-r0
+  status: newest
+  summary: POSIX compliant regexp matching library (documentation)
+  maintainers:
+    - alhassanaraouf@disroot.org
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_25
+  subrepo: community
+  srcname: tre
+  binname: tre
+  visiblename: tre
+  version: 0.9.0
+  origversion: 0.9.0-r0
+  status: newest
+  summary: POSIX compliant regexp matching library
+  maintainers:
+    - alhassanaraouf@disroot.org
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_25
+  subrepo: community
+  srcname: tre
+  binname: tre-dev
+  visiblename: tre-dev
+  version: 0.9.0
+  origversion: 0.9.0-r0
+  status: newest
+  summary: POSIX compliant regexp matching library (development files)
+  maintainers:
+    - alhassanaraouf@disroot.org
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_25
+  subrepo: community
+  srcname: tre
+  binname: tre-static
+  visiblename: tre-static
+  version: 0.9.0
+  origversion: 0.9.0-r0
+  status: newest
+  summary: POSIX compliant regexp matching library (static library)
+  maintainers:
+    - alhassanaraouf@disroot.org
+  licenses:
+    - BSD-2-Clause
+- repo: debian_11
+  subrepo: bullseye/main
+  srcname: tre
+  binnames:
+    - libtre5
+    - libtre-dev
+    - tre-agrep
+  visiblename: tre
+  version: 0.8.0
+  origversion: 0.8.0-6
+  status: outdated
+  maintainers:
+    - sanvila@debian.org
+    - pdm@debian.org
+  categories:
+    - libs
 - repo: alpine_edge
   subrepo: community
   srcname: tre
@@ -168,6 +306,18 @@
     - BSD
   categories:
     - Unspecified
+- repo: aosc
+  srcname: app-utils/tre
+  binname: tre
+  visiblename: tre
+  version: 0.9.0
+  origversion: null
+  status: newest
+  summary: The approximate regex matching library and agrep command line tool
+  maintainers:
+    - fallback-mnt-aosc@repology
+  categories:
+    - utils
 - repo: arch
   subrepo: extra
   srcname: tre
@@ -202,77 +352,22 @@
   summary: POSIX compliant regexp matching library. Includes agrep for approximate grepping.
   licenses:
     - custom:BSD
-- repo: chromebrew
+- repo: kali_rolling
+  subrepo: main
   srcname: tre
+  binnames:
+    - libtre5
+    - libtre-dev
+    - tre-agrep
   visiblename: tre
   version: 0.9.0
-  origversion: null
+  origversion: 0.9.0-2
   status: newest
-  summary: The approximate regex matching library and agrep command line tool.
-  licenses:
-    - BSD-2
-- repo: conancenter
-  srcname: tre
-  visiblename: tre
-  version: cci.20230717
-  origversion: null
-  status: outdated
-- repo: cygwin
-  srcname: tre
-  binname: agrep
-  visiblename: agrep
-  version: 0.9.0
-  origversion: 0.9.0-1
-  status: newest
-  summary: Regexp matching library
   maintainers:
-    - andrew.schulman@cygwin
-  licenses:
-    - BSD-2-Clause
+    - sanvila@debian.org
+    - pdm@debian.org
   categories:
-    - Utils
-- repo: cygwin
-  srcname: tre
-  binname: libtre-devel
-  visiblename: libtre-devel
-  version: 0.9.0
-  origversion: 0.9.0-1
-  status: newest
-  summary: Regexp matching library
-  maintainers:
-    - andrew.schulman@cygwin
-  licenses:
-    - BSD-2-Clause
-  categories:
-    - Devel
-- repo: cygwin
-  srcname: tre
-  binname: libtre5
-  visiblename: libtre5
-  version: 0.9.0
-  origversion: 0.9.0-1
-  status: newest
-  summary: Regexp matching library
-  maintainers:
-    - andrew.schulman@cygwin
-  licenses:
-    - BSD-2-Clause
-  categories:
-    - Libs
-- repo: cygwin
-  srcname: tre
-  binname: tre-debuginfo
-  visiblename: tre-debuginfo
-  version: 0.9.0
-  origversion: 0.9.0-1
-  status: newest
-  summary: Regexp matching library
-  maintainers:
-    - andrew.schulman@cygwin
-  licenses:
-    - BSD-2-Clause
-  categories:
-    - Debug
+    - libs
 - repo: debian_12
   subrepo: bookworm/main
   srcname: tre
@@ -369,185 +464,6 @@
     - pdm@debian.org
   categories:
     - libs
-- repo: epel_7
-  srcname: tre
-  visiblename: tre
-  version: 0.8.0
-  origversion: 0.8.0-18.20140228gitc2f5d13.el7
-  status: outdated
-  summary: POSIX compatible regexp library with approximate matching
-  licenses:
-    - BSD
-  categories:
-    - Unspecified
-- repo: epel_8
-  srcname: tre
-  visiblename: tre
-  version: 0.8.0
-  origversion: 0.8.0-27.20140228gitc2f5d13.el8
-  status: outdated
-  summary: POSIX compatible regexp library with approximate matching
-  licenses:
-    - BSD
-  categories:
-    - Unspecified
-- repo: liguros_develop
-  srcname: dev-libs/tre
-  visiblename: dev-libs/tre
-  version: 0.9.0
-  origversion: 0.9.0-r1
-  status: newest
-  summary: Lightweight, robust, and efficient POSIX compliant regexp matching library
-  maintainers:
-    - shell-tools@gentoo.org
-  licenses:
-    - BSD-2
-  categories:
-    - dev-libs
-- repo: pardus_21
-  subrepo: main
-  srcname: tre
-  binnames:
-    - libtre5
-    - libtre-dev
-    - tre-agrep
-  visiblename: tre
-  version: 0.8.0
-  origversion: 0.8.0-6
-  status: outdated
-  maintainers:
-    - sanvila@debian.org
-    - pdm@debian.org
-  categories:
-    - libs
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: tre
-  binnames:
-    - libtre5
-    - libtre-dev
-    - tre-agrep
-  visiblename: tre
-  version: 0.9.0
-  origversion: 0.9.0-1
-  status: newest
-  maintainers:
-    - sanvila@debian.org
-    - pdm@debian.org
-  categories:
-    - libs
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: tre
-  binnames:
-    - libtre-dev
-    - libtre5
-    - tre-agrep
-  visiblename: tre
-  version: 0.9.0
-  origversion: 0.9.0-1
-  status: newest
-  maintainers:
-    - sanvila@debian.org
-    - pdm@debian.org
-  categories:
-    - libdevel
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: tre
-  binnames:
-    - libtre5
-    - libtre-dev
-    - tre-agrep
-  visiblename: tre
-  version: 0.8.0
-  origversion: 0.8.0-7
-  status: outdated
-  maintainers:
-    - sanvila@debian.org
-    - pdm@debian.org
-  categories:
-    - libs
-- repo: raspbian_stable
-  subrepo: main
-  srcname: tre
-  binnames:
-    - libtre5
-    - libtre-dev
-    - tre-agrep
-  visiblename: tre
-  version: 0.9.0
-  origversion: 0.9.0-1
-  status: newest
-  maintainers:
-    - sanvila@debian.org
-    - pdm@debian.org
-  categories:
-    - libs
-- repo: raspbian_testing
-  subrepo: main
-  srcname: tre
-  binnames:
-    - libtre5
-    - libtre-dev
-    - tre-agrep
-  visiblename: tre
-  version: 0.9.0
-  origversion: 0.9.0-2
-  status: newest
-  maintainers:
-    - sanvila@debian.org
-    - pdm@debian.org
-  categories:
-    - libs
-- repo: pkgsrc_current
-  srcname: devel/tre
-  binname: tre
-  visiblename: devel/tre
-  version: 0.8.0
-  origversion: null
-  status: outdated
-  summary: Lightweight and robust POSIX compliant regexp matching library
-  maintainers:
-    - agc@netbsd.org
-  categories:
-    - devel
-- repo: pld
-  srcname: tre
-  visiblename: tre
-  version: 0.9.0
-  origversion: 0.9.0-2
-  status: newest
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: tre
-  binnames:
-    - libtre-dev
-    - libtre5
-    - tre-agrep
-  visiblename: tre
-  version: 0.8.0
-  origversion: 0.8.0-6
-  status: outdated
-  maintainers:
-    - sanvila@debian.org
-    - pdm@debian.org
-  categories:
-    - libdevel
-- repo: apertis_v2023
-  subrepo: v2023/development
-  srcname: tre
-  binnames:
-    - libtre5
-    - libtre-dev
-    - tre-agrep
-  visiblename: tre
-  version: 0.8.0
-  origversion: 0.8.0-6co1
-  status: outdated
-  maintainers:
-    - sanvila@debian.org
-    - pdm@debian.org
 - repo: devuan_4_0
   subrepo: chimaera/main
   srcname: tre
@@ -580,15 +496,28 @@
     - pdm@debian.org
   categories:
     - libs
-- repo: os4depot
-  binname: development/library/misc/libtre.lha
-  visiblename: libtre.lha
+- repo: epel_7
+  srcname: tre
+  visiblename: tre
   version: 0.8.0
-  origversion: null
+  origversion: 0.8.0-18.20140228gitc2f5d13.el7
   status: outdated
-  summary: regexp matching library, agrep
+  summary: POSIX compatible regexp library with approximate matching
+  licenses:
+    - BSD
   categories:
-    - development/library/misc
+    - Unspecified
+- repo: epel_8
+  srcname: tre
+  visiblename: tre
+  version: 0.8.0
+  origversion: 0.8.0-27.20140228gitc2f5d13.el8
+  status: outdated
+  summary: POSIX compatible regexp library with approximate matching
+  licenses:
+    - BSD
+  categories:
+    - Unspecified
 - repo: epel_9
   srcname: tre
   binnames:
@@ -659,6 +588,15 @@
     - BSD
   categories:
     - Unspecified
+- repo: kiss_community
+  subrepo: community
+  srcname: tre
+  visiblename: tre
+  version: 0.8.0
+  origversion: null
+  status: outdated
+  maintainers:
+    - taaparthur@disroot.org
 - repo: fedora_41
   subrepo: release
   srcname: tre
@@ -755,16 +693,6 @@
     - BSD-2-Clause
   categories:
     - Unspecified
-- repo: pacstall
-  srcname: tre-git
-  binname: tre-git
-  visiblename: tre-git
-  version: a813038b
-  origversion: a813038b-1
-  status: rolling
-  summary: Tree command, improved
-  maintainers:
-    - diegomagdaleno@pm.me
 - repo: fedora_45
   subrepo: release
   srcname: tre
@@ -858,31 +786,6 @@
   origversion: null
   status: newest
   summary: Lightweight, POSIX-compliant regular expression (regex) library
-- repo: kali_rolling
-  subrepo: main
-  srcname: tre
-  binnames:
-    - libtre5
-    - libtre-dev
-    - tre-agrep
-  visiblename: tre
-  version: 0.9.0
-  origversion: 0.9.0-2
-  status: newest
-  maintainers:
-    - sanvila@debian.org
-    - pdm@debian.org
-  categories:
-    - libs
-- repo: kiss_community
-  subrepo: community
-  srcname: tre
-  visiblename: tre
-  version: 0.8.0
-  origversion: null
-  status: outdated
-  maintainers:
-    - taaparthur@disroot.org
 - repo: liguros_stable
   srcname: dev-libs/tre
   visiblename: dev-libs/tre
@@ -897,6 +800,19 @@
   categories:
     - dev-libs
 - repo: liguros_stable
+  srcname: dev-libs/tre
+  visiblename: dev-libs/tre
+  version: 0.9.0
+  origversion: 0.9.0-r1
+  status: newest
+  summary: Lightweight, robust, and efficient POSIX compliant regexp matching library
+  maintainers:
+    - shell-tools@gentoo.org
+  licenses:
+    - BSD-2
+  categories:
+    - dev-libs
+- repo: liguros_develop
   srcname: dev-libs/tre
   visiblename: dev-libs/tre
   version: 0.9.0
@@ -1021,6 +937,25 @@
   summary: The approximate regex matching library and agrep command line tool (mingw-w64)
   licenses:
     - BSD
+- repo: openeuler_22_03_lts_sp3
+  srcname: tre
+  binnames:
+    - tre
+    - tre-common
+    - tre-devel
+    - python3-tre
+    - agrep
+    - tre-debuginfo
+    - tre-debugsource
+  visiblename: tre
+  version: 0.8.0
+  origversion: 0.8.0-1.oe2203sp3
+  status: outdated
+  summary: POSIX compatible regexp library with approximate matching
+  licenses:
+    - BSD
+  categories:
+    - Unspecified
 - repo: msys2_mingw
   subrepo: x86_64
   srcname: mingw-w64-libtre
@@ -1046,19 +981,6 @@
 - repo: msys2_msys2
   subrepo: x86_64
   srcname: libtre
-  binname: libtre-devel
-  visiblename: libtre-devel
-  version: 0.9.0
-  origversion: 0.9.0-1
-  status: newest
-  summary: Libtre headers and libraries (development)
-  licenses:
-    - BSD
-  categories:
-    - development
-- repo: msys2_msys2
-  subrepo: x86_64
-  srcname: libtre
   binname: libtre
   visiblename: libtre
   version: 0.9.0
@@ -1069,22 +991,19 @@
     - BSD
   categories:
     - libraries
-- repo: parrot
-  subrepo: parrot/main
-  srcname: tre
-  binnames:
-    - libtre5
-    - libtre-dev
-    - tre-agrep
-  visiblename: tre
+- repo: msys2_msys2
+  subrepo: x86_64
+  srcname: libtre
+  binname: libtre-devel
+  visiblename: libtre-devel
   version: 0.9.0
   origversion: 0.9.0-1
   status: newest
-  maintainers:
-    - sanvila@debian.org
-    - pdm@debian.org
+  summary: Libtre headers and libraries (development)
+  licenses:
+    - BSD
   categories:
-    - libs
+    - development
 - repo: msys2_ucrt64
   srcname: mingw-w64-libtre
   binname: mingw-w64-ucrt-x86_64-libtre
@@ -1184,25 +1103,17 @@
     - kili@openbsd.org
   categories:
     - textproc
-- repo: openeuler_22_03_lts_sp3
-  srcname: tre
-  binnames:
-    - tre
-    - tre-common
-    - tre-devel
-    - python3-tre
-    - agrep
-    - tre-debuginfo
-    - tre-debugsource
-  visiblename: tre
-  version: 0.8.0
-  origversion: 0.8.0-1.oe2203sp3
-  status: outdated
-  summary: POSIX compatible regexp library with approximate matching
-  licenses:
-    - BSD
+- repo: stalix
+  srcname: bin/agrep
+  binname: bin/agrep
+  visiblename: bin/agrep
+  version: 0.9.0
+  origversion: null
+  status: newest
+  maintainers:
+    - anton@samokhvalov.xyz
   categories:
-    - Unspecified
+    - bin
 - repo: openeuler_22_03_lts_sp4
   srcname: tre
   binnames:
@@ -1260,15 +1171,6 @@
     - BSD-2-Clause
   categories:
     - Unspecified
-- repo: pclinuxos
-  srcname: tre
-  visiblename: tre
-  version: 0.8.0
-  origversion: 0.8.0-1pclos2011
-  status: outdated
-  summary: Lightweight, robust, and efficient POSIX compliant regexp matching library
-  categories:
-    - System/Libraries
 - repo: openeuler_24_09
   srcname: tre
   binnames:
@@ -1416,26 +1318,6 @@
     - GPL
   categories:
     - System/Libraries
-- repo: openmandriva_cooker
-  subrepo: unsupported/release
-  srcname: tre
-  binnames:
-    - lib64tre5
-    - agrep
-    - lib64tre-devel
-    - tre-debuginfo
-    - tre-debugsource
-  visiblename: tre
-  version: 0.8.0
-  origversion: 0.8.0-2
-  status: legacy
-  summary: Lightweight, robust, and efficient POSIX compliant regexp matching library
-  maintainers:
-    - bero@lindev.ch
-  licenses:
-    - GPL
-  categories:
-    - System/Libraries
 - repo: opensuse_leap_15_5
   subrepo: main/oss
   srcname: tre
@@ -1497,6 +1379,82 @@
     - BSD-3-Clause
   categories:
     - Development/Libraries/C and C++
+- repo: os4depot
+  binname: development/library/misc/libtre.lha
+  visiblename: libtre.lha
+  version: 0.8.0
+  origversion: null
+  status: outdated
+  summary: regexp matching library, agrep
+  categories:
+    - development/library/misc
+- repo: pacstall
+  srcname: tre-git
+  binname: tre-git
+  visiblename: tre-git
+  version: a813038b
+  origversion: a813038b-1
+  status: rolling
+  summary: Tree command, improved
+  maintainers:
+    - diegomagdaleno@pm.me
+- repo: pardus_21
+  subrepo: main
+  srcname: tre
+  binnames:
+    - libtre5
+    - libtre-dev
+    - tre-agrep
+  visiblename: tre
+  version: 0.8.0
+  origversion: 0.8.0-6
+  status: outdated
+  maintainers:
+    - sanvila@debian.org
+    - pdm@debian.org
+  categories:
+    - libs
+- repo: parrot
+  subrepo: parrot/main
+  srcname: tre
+  binnames:
+    - libtre5
+    - libtre-dev
+    - tre-agrep
+  visiblename: tre
+  version: 0.9.0
+  origversion: 0.9.0-1
+  status: newest
+  maintainers:
+    - sanvila@debian.org
+    - pdm@debian.org
+  categories:
+    - libs
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: tre
+  binnames:
+    - libtre5
+    - libtre-dev
+    - tre-agrep
+  visiblename: tre
+  version: 0.9.0
+  origversion: 0.9.0-1
+  status: newest
+  maintainers:
+    - sanvila@debian.org
+    - pdm@debian.org
+  categories:
+    - libs
+- repo: pclinuxos
+  srcname: tre
+  visiblename: tre
+  version: 0.8.0
+  origversion: 0.8.0-1pclos2011
+  status: outdated
+  summary: Lightweight, robust, and efficient POSIX compliant regexp matching library
+  categories:
+    - System/Libraries
 - repo: pkgsrc_2026_2
   srcname: devel/tre
   binname: tre
@@ -1521,6 +1479,104 @@
     - agc@netbsd.org
   categories:
     - devel
+- repo: pkgsrc_current
+  srcname: devel/tre
+  binname: tre
+  visiblename: devel/tre
+  version: 0.8.0
+  origversion: null
+  status: outdated
+  summary: Lightweight and robust POSIX compliant regexp matching library
+  maintainers:
+    - agc@netbsd.org
+  categories:
+    - devel
+- repo: pld
+  srcname: tre
+  visiblename: tre
+  version: 0.9.0
+  origversion: 0.9.0-2
+  status: newest
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: tre
+  binnames:
+    - libtre-dev
+    - libtre5
+    - tre-agrep
+  visiblename: tre
+  version: 0.8.0
+  origversion: 0.8.0-6
+  status: outdated
+  maintainers:
+    - sanvila@debian.org
+    - pdm@debian.org
+  categories:
+    - libdevel
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: tre
+  binnames:
+    - libtre-dev
+    - libtre5
+    - tre-agrep
+  visiblename: tre
+  version: 0.9.0
+  origversion: 0.9.0-1
+  status: newest
+  maintainers:
+    - sanvila@debian.org
+    - pdm@debian.org
+  categories:
+    - libdevel
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: tre
+  binnames:
+    - libtre5
+    - libtre-dev
+    - tre-agrep
+  visiblename: tre
+  version: 0.8.0
+  origversion: 0.8.0-7
+  status: outdated
+  maintainers:
+    - sanvila@debian.org
+    - pdm@debian.org
+  categories:
+    - libs
+- repo: raspbian_stable
+  subrepo: main
+  srcname: tre
+  binnames:
+    - libtre5
+    - libtre-dev
+    - tre-agrep
+  visiblename: tre
+  version: 0.9.0
+  origversion: 0.9.0-1
+  status: newest
+  maintainers:
+    - sanvila@debian.org
+    - pdm@debian.org
+  categories:
+    - libs
+- repo: raspbian_testing
+  subrepo: main
+  srcname: tre
+  binnames:
+    - libtre5
+    - libtre-dev
+    - tre-agrep
+  visiblename: tre
+  version: 0.9.0
+  origversion: 0.9.0-2
+  status: newest
+  maintainers:
+    - sanvila@debian.org
+    - pdm@debian.org
+  categories:
+    - libs
 - repo: rosa_2019_1
   subrepo: contrib/release
   srcname: tre
@@ -1571,17 +1627,6 @@
     - urchlay@slackware.uk
   categories:
     - libraries
-- repo: stalix
-  srcname: bin/agrep
-  binname: bin/agrep
-  visiblename: bin/agrep
-  version: 0.9.0
-  origversion: null
-  status: newest
-  maintainers:
-    - anton@samokhvalov.xyz
-  categories:
-    - bin
 - repo: stalix_dev
   srcname: bin/agrep
   binname: bin/agrep
@@ -1607,22 +1652,6 @@
   categories:
     - base/library
 - repo: ubuntu_14_04
-  subrepo: trusty/universe
-  srcname: tre
-  binnames:
-    - libtre5
-    - libtre-dev
-    - tre-agrep
-  visiblename: tre
-  version: 0.8.0
-  origversion: 0.8.0-3ubuntu1
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - pdm@debian.org
-  categories:
-    - universe/libs
-- repo: ubuntu_14_04
   subrepo: trusty-updates/universe
   srcname: tre
   binnames:
@@ -1632,6 +1661,22 @@
   visiblename: tre
   version: 0.8.0
   origversion: 0.8.0-3+deb7u1ubuntu1
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - pdm@debian.org
+  categories:
+    - universe/libs
+- repo: ubuntu_14_04
+  subrepo: trusty/universe
+  srcname: tre
+  binnames:
+    - libtre5
+    - libtre-dev
+    - tre-agrep
+  visiblename: tre
+  version: 0.8.0
+  origversion: 0.8.0-3ubuntu1
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
