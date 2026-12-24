@@ -39,12 +39,6 @@
 - repo: aix_osp
   srcname: tre
   visiblename: tre
-  version: 0.8.0
-  origversion: 0.8.0-2
-  status: outdated
-- repo: aix_osp
-  srcname: tre
-  visiblename: tre
   version: 0.7.5
   origversion: 0.7.5-1
   status: legacy
@@ -60,32 +54,12 @@
   version: 0.8.0
   origversion: 0.8.0-1
   status: outdated
-- repo: alpine_3_25
-  subrepo: community
+- repo: aix_osp
   srcname: tre
-  binname: agrep
-  visiblename: agrep
-  version: 0.9.0
-  origversion: 0.9.0-r0
-  status: newest
-  summary: approximate grepping
-  maintainers:
-    - alhassanaraouf@disroot.org
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_25
-  subrepo: community
-  srcname: tre
-  binname: agrep-doc
-  visiblename: agrep-doc
-  version: 0.9.0
-  origversion: 0.9.0-r0
-  status: newest
-  summary: POSIX compliant regexp matching library (documentation)
-  maintainers:
-    - alhassanaraouf@disroot.org
-  licenses:
-    - BSD-2-Clause
+  visiblename: tre
+  version: 0.8.0
+  origversion: 0.8.0-2
+  status: outdated
 - repo: alpine_3_25
   subrepo: community
   srcname: tre
@@ -125,6 +99,58 @@
     - alhassanaraouf@disroot.org
   licenses:
     - BSD-2-Clause
+- repo: alpine_3_25
+  subrepo: community
+  srcname: tre
+  binname: agrep
+  visiblename: agrep
+  version: 0.9.0
+  origversion: 0.9.0-r0
+  status: newest
+  summary: approximate grepping
+  maintainers:
+    - alhassanaraouf@disroot.org
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_25
+  subrepo: community
+  srcname: tre
+  binname: agrep-doc
+  visiblename: agrep-doc
+  version: 0.9.0
+  origversion: 0.9.0-r0
+  status: newest
+  summary: POSIX compliant regexp matching library (documentation)
+  maintainers:
+    - alhassanaraouf@disroot.org
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_edge
+  subrepo: community
+  srcname: tre
+  binname: agrep
+  visiblename: agrep
+  version: 0.9.0
+  origversion: 0.9.0-r0
+  status: newest
+  summary: approximate grepping
+  maintainers:
+    - alhassanaraouf@disroot.org
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_edge
+  subrepo: community
+  srcname: tre
+  binname: agrep-doc
+  visiblename: agrep-doc
+  version: 0.9.0
+  origversion: 0.9.0-r0
+  status: newest
+  summary: POSIX compliant regexp matching library (documentation)
+  maintainers:
+    - alhassanaraouf@disroot.org
+  licenses:
+    - BSD-2-Clause
 - repo: alpine_edge
   subrepo: community
   srcname: tre
@@ -160,32 +186,6 @@
   origversion: 0.9.0-r0
   status: newest
   summary: POSIX compliant regexp matching library (static library)
-  maintainers:
-    - alhassanaraouf@disroot.org
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_edge
-  subrepo: community
-  srcname: tre
-  binname: agrep
-  visiblename: agrep
-  version: 0.9.0
-  origversion: 0.9.0-r0
-  status: newest
-  summary: approximate grepping
-  maintainers:
-    - alhassanaraouf@disroot.org
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_edge
-  subrepo: community
-  srcname: tre
-  binname: agrep-doc
-  visiblename: agrep-doc
-  version: 0.9.0
-  origversion: 0.9.0-r0
-  status: newest
-  summary: POSIX compliant regexp matching library (documentation)
   maintainers:
     - alhassanaraouf@disroot.org
   licenses:
@@ -629,24 +629,6 @@
   categories:
     - Unspecified
 - repo: fedora_42
-  subrepo: release
-  srcname: tre
-  binnames:
-    - tre
-    - tre-common
-    - tre-devel
-    - python3-tre
-    - agrep
-  visiblename: tre
-  version: 0.8.0
-  origversion: 0.8.0-47.20140228gitc2f5d13.fc42
-  status: legacy
-  summary: POSIX compatible regexp library with approximate matching
-  licenses:
-    - LicenseRef-Callaway-BSD
-  categories:
-    - Unspecified
-- repo: fedora_42
   subrepo: updates
   srcname: tre
   binnames:
@@ -664,6 +646,24 @@
   summary: POSIX compatible regexp library with approximate matching
   licenses:
     - BSD-2-Clause
+  categories:
+    - Unspecified
+- repo: fedora_42
+  subrepo: release
+  srcname: tre
+  binnames:
+    - tre
+    - tre-common
+    - tre-devel
+    - python3-tre
+    - agrep
+  visiblename: tre
+  version: 0.8.0
+  origversion: 0.8.0-47.20140228gitc2f5d13.fc42
+  status: legacy
+  summary: POSIX compatible regexp library with approximate matching
+  licenses:
+    - LicenseRef-Callaway-BSD
   categories:
     - Unspecified
 - repo: fedora_43
@@ -978,19 +978,6 @@
 - repo: msys2_msys2
   subrepo: x86_64
   srcname: libtre
-  binname: libtre-devel
-  visiblename: libtre-devel
-  version: 0.9.0
-  origversion: 0.9.0-1
-  status: newest
-  summary: Libtre headers and libraries (development)
-  licenses:
-    - BSD
-  categories:
-    - development
-- repo: msys2_msys2
-  subrepo: x86_64
-  srcname: libtre
   binname: libtre
   visiblename: libtre
   version: 0.9.0
@@ -1001,6 +988,19 @@
     - BSD
   categories:
     - libraries
+- repo: msys2_msys2
+  subrepo: x86_64
+  srcname: libtre
+  binname: libtre-devel
+  visiblename: libtre-devel
+  version: 0.9.0
+  origversion: 0.9.0-1
+  status: newest
+  summary: Libtre headers and libraries (development)
+  licenses:
+    - BSD
+  categories:
+    - development
 - repo: msys2_ucrt64
   srcname: mingw-w64-libtre
   binname: mingw-w64-ucrt-x86_64-libtre
@@ -1652,22 +1652,6 @@
   categories:
     - base/library
 - repo: ubuntu_14_04
-  subrepo: trusty/universe
-  srcname: tre
-  binnames:
-    - libtre5
-    - libtre-dev
-    - tre-agrep
-  visiblename: tre
-  version: 0.8.0
-  origversion: 0.8.0-3ubuntu1
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - pdm@debian.org
-  categories:
-    - universe/libs
-- repo: ubuntu_14_04
   subrepo: trusty-updates/universe
   srcname: tre
   binnames:
@@ -1677,6 +1661,22 @@
   visiblename: tre
   version: 0.8.0
   origversion: 0.8.0-3+deb7u1ubuntu1
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - pdm@debian.org
+  categories:
+    - universe/libs
+- repo: ubuntu_14_04
+  subrepo: trusty/universe
+  srcname: tre
+  binnames:
+    - libtre5
+    - libtre-dev
+    - tre-agrep
+  visiblename: tre
+  version: 0.8.0
+  origversion: 0.8.0-3ubuntu1
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
@@ -1859,6 +1859,18 @@
     - pdm@debian.org
   categories:
     - universe/libs
+- repo: vaur
+  srcname: mingw-w64-libtre-git
+  binname: mingw-w64-libtre-git
+  visiblename: mingw-w64-libtre-git
+  version: r280.71bfcaf
+  origversion: r280.71bfcaf-1
+  status: rolling
+  summary: The approximate regex matching library and agrep command line tool (mingw-w64)
+  maintainers:
+    - patlefort@aur
+  licenses:
+    - BSD-2-Clause
 - repo: vcpkg
   srcname: tre
   visiblename: tre
@@ -1892,10 +1904,3 @@
     - xtraeme@voidlinux.eu
   licenses:
     - BSD-2-Clause
-- repo: wikidata
-  srcname: Q7671327
-  visiblename: TRE
-  version: 0.9.0
-  origversion: null
-  status: newest
-  summary: regexp library supporting fuzzy matching
