@@ -24,6 +24,16 @@ Total: **1,358** lines of code across **14** files in the top 5 languages.
 | Elvish | 44 | 0 | 2 | 1 |
 | Nix | 40 | 1 | 2 | 1 |
 
+## OpenSSF Scorecard
+
+Overall score: **2.8 / 10**
+
+Lowest-scoring checks:
+
+- **Code-Review** (0/10) — Found 1/30 approved changesets -- score normalized to 0
+- **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
+- **Packaging** (-1/10) — packaging workflow not detected
+
 ## Source
 
 - **Upstream**: <https://github.com/dduan/tre>
@@ -37,7 +47,7 @@ Total: **1,358** lines of code across **14** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,232 · **Forks**: 32 · **Open issues**: 48 · **Contributors**: 4
+- **Stars**: 1,233 · **Forks**: 32 · **Open issues**: 48 · **Contributors**: 4
 
 ## Totals (cumulative)
 
@@ -47,12 +57,12 @@ Total: **1,358** lines of code across **14** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-25 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-25 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-27 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-29 | 0 | 0 | 3 | 0 | 0 | 0 |
-| last720d | 2025-01-03 | 0 | 0 | 4 | 0 | 2 | 0 |
+| 30d | 2026-11-25 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-26 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-26 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-28 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-30 | 0 | 0 | 3 | 0 | 0 | 0 |
+| last720d | 2025-01-04 | 0 | 0 | 4 | 0 | 2 | 0 |
 
 ## Release assets
 
@@ -67,25 +77,6 @@ Total: **1,358** lines of code across **14** files in the top 5 languages.
 | [tre-v0.4.0-x86_64-unknown-linux-musl.tar.gz](https://github.com/dduan/tre/releases/download/v0.4.0/tre-v0.4.0-x86_64-unknown-linux-musl.tar.gz) | 783.0 KiB | `native/linux/x64/musl` |
 | [tre-v0.4.1-x86_64-pc-windows-msvc.msi](https://github.com/dduan/tre/releases/download/v0.4.0/tre-v0.4.1-x86_64-pc-windows-msvc.msi) | 1000.0 KiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **136** distros on [repology.org](https://repology.org/project/tre). **76** are ✅ on the latest upstream release, **50** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `0.9.0` | ✅ latest |
-| Debian 14 | `0.9.0` | ✅ latest |
-| Debian 13 | `0.9.0` | ✅ latest |
-| Ubuntu 26.04 LTS | `0.9.0` | ✅ latest |
-| Ubuntu 24.04 LTS | `0.8.0` | ⚠️ outdated |
-| Arch | `0.9.0` | ✅ latest |
-| Homebrew | `0.9.0` | ✅ latest |
-| Fedora rawhide | `0.9.0` | ✅ latest |
-| Nix unstable | `0.9.0` | ✅ latest |
-| Void | `0.8.0` | ⚠️ outdated |
-| Alpine edge | `0.9.0` | ✅ latest |
-| openSUSE Tumbleweed | `0.9.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for tre lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `tre` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -95,4 +86,4 @@ Install metadata for tre lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:01:25Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T05:57:40Z._
